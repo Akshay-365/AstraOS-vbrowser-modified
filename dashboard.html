@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakura Cyber Terminal</title>
+  <link rel="stylesheet" href="dashboard-styles.css">
+</head>
+<body>
+  <div class="cyber-dashboard">
+     <button id="theme-toggle" class="theme-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+    </button>
+    <header class="dashboard-header">
+      <div class="header-content">
+        <h1 class="terminal-title">Dashboard</h1>
+        <p class="terminal-subtitle">Sakura Network Terminal</p>
+      </div>
+    </header>
+    
+    <main class="dashboard-grid">
+      <div class="dashboard-card virtual-browser-card">
+        <div class="card-glass-overlay"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M4 5h16v14H4V5zm2 2v10h12V7H6zm3 3a1 1 0 112 0 1 1 0 01-2 0zm3 0a1 1 0 112 0 1 1 0 01-2 0zm3 0a1 1 0 112 0 1 1 0 01-2 0z"/>
+            </svg>
+          </div>
+          <h2>Virtual Browser</h2>
+          <button onclick="launchVirtualBrowser()" class="glass-btn">Launch</button>
+        </div>
+      </div>
+      
+      <div class="dashboard-card live-streamer-card">
+        <div class="card-glass-overlay"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17 9.2l5-3.2v12l-5-3.2V19H3V5h14v4.2zm-2-1.2H5v10h10V8zM2 4v16h16V4H2zm19 2.2L17 9v6l4 2.8V6.2z"/>
+            </svg>
+          </div>
+          <h2>Live Streamer</h2>
+          <button onclick="launchLiveStreamer()" class="glass-btn">Start</button>
+        </div>
+      </div>
+      
+      <div class="dashboard-card live-logs-card">
+        <div class="card-glass-overlay"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20 2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM8 20H4v-4h4v4zm0-6H4v-4h4v4zm0-6H4V4h4v4zm6 12h-4v-4h4v4zm0-6h-4v-4h4v4zm0-6h-4V4h4v4zm6 12h-4v-4h4v4zm0-6h-4v-4h4v4zm0-6h-4V4h4v4z"/>
+            </svg>
+          </div>
+          <h2>Code Hacks</h2>
+          <button onclick="launchLiveLogs()" class="glass-btn">Trace</button>
+        </div>
+      </div>
+    </main>
+    
+    <div id="console-output" class="dashboard-console"></div>
+  </div>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
